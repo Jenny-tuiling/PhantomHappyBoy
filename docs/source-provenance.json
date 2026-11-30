@@ -1,6 +1,6 @@
 {
   "baseline": "2026.11.25-clean-test",
-  "version": "2026.11.26-single-player-fixes",
+  "version": "2026.11.30-game-update",
   "runtime_changed": true,
   "files": [
     {
@@ -237,11 +237,11 @@
     },
     {
       "path": "src/party-setup/BaseSwitcher.cs",
-      "sha256": "39bb048bbb8ce6777fb71a05d41f425470c0fdeeb1f1853902ef6a2850507c61"
+      "sha256": "1b7d270c10ffb82717fd6ca8846cc414558ca446fb49e5fe5cd6af3b19784f51"
     },
     {
       "path": "src/party-setup/BaseSwitchTests.cs",
-      "sha256": "754ff1d64840cfc17c21ab78b288224deecfb9b4eae1ca0143be3b0f811846f5"
+      "sha256": "be0fd1ad458abd756ac3136bb00d7d337a04acdb96bf898a25b8356d29bd3038"
     },
     {
       "path": "src/party-setup/build_setup.py",

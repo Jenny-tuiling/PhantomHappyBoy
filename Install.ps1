@@ -25,7 +25,7 @@ $GameRoot=[IO.Path]::GetFullPath($GameRoot).TrimEnd('\')
 $exe=Join-Path $GameRoot 'platform\steam\PBZ.exe'
 $mod=Join-Path $GameRoot 'platform\steam\ue4ss\Mods\PBZCoop'
 if(-not(Test-Path -LiteralPath $exe)){throw '所选位置不是支持的 PBZ 游戏根目录。'}
-if((Get-FileHash -LiteralPath $exe).Hash -ne '4415933CE33476F14C837ABB61A1B60AF8B78CD81783896501913A7AAC69E423'){throw '游戏版本不匹配。本包只验证 Steam build 26367565；未安装任何文件。'}
+if((Get-FileHash -LiteralPath $exe).Hash -notin @('4415933CE33476F14C837ABB61A1B60AF8B78CD81783896501913A7AAC69E423','044F0C0436EA59B09C542A06CF7EFDA6D79513C6694E8718C5DFFF57745D4BF7')){throw '游戏版本不匹配。本包仅接受 Steam build 26367565 / 26936481 的已登记程序；未安装任何文件。'}
 $payload=Join-Path $PSScriptRoot 'payload'
 $dest=Join-Path $GameRoot 'platform\steam'
 $manifest=Get-Content (Join-Path $PSScriptRoot 'payload-manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json

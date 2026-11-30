@@ -10,6 +10,11 @@ class BaseSwitchTests {
  static void Json(string p,object x){File.WriteAllText(p,new JavaScriptSerializer().Serialize(x));}
  static void Put(string p,string text){Directory.CreateDirectory(Path.GetDirectoryName(p));File.WriteAllText(p,text);}
  static void Main(){
+  Check(BaseSwitcher.SupportedGameHash("4415933CE33476F14C837ABB61A1B60AF8B78CD81783896501913A7AAC69E423"),"previous build retained");
+  Check(BaseSwitcher.SupportedGameHash("044F0C0436EA59B09C542A06CF7EFDA6D79513C6694E8718C5DFFF57745D4BF7"),"26936481 exact executable accepted");
+  Check(!BaseSwitcher.SupportedGameHash(null),"missing game rejected");
+  Check(!BaseSwitcher.SupportedGameHash(new string('0',64)),"unknown build rejected");
+  Check(!BaseSwitcher.SupportedGameHash("26936481"),"build label is not a fingerprint");
   string root=Path.Combine(Path.GetTempPath(),"PBZBaseFixture-"+Guid.NewGuid().ToString("N"));
   string mod=Path.Combine(root,"mod"),versions=Path.Combine(root,"versions");
   string[] files={"dlls/main.dll","Scripts/main.lua","Scripts/local_lifecycle.lua"};

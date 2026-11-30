@@ -16,7 +16,8 @@ class BaseChange { public string path;public string before;public string after;p
 class BaseJournal { public string state;public BaseChange[] files; }
 static class BaseSwitcher {
  static JavaScriptSerializer json=new JavaScriptSerializer();
- static void CheckBuild(string mod){string exe=Path.GetFullPath(Path.Combine(mod,"..","..","..","PBZ.exe"));if(Hash(exe)!="4415933CE33476F14C837ABB61A1B60AF8B78CD81783896501913A7AAC69E423")throw new Exception("游戏版本不匹配，停止使用固定版本的底座");}
+ internal static bool SupportedGameHash(string hash){return hash=="4415933CE33476F14C837ABB61A1B60AF8B78CD81783896501913A7AAC69E423"||hash=="044F0C0436EA59B09C542A06CF7EFDA6D79513C6694E8718C5DFFF57745D4BF7";}
+ static void CheckBuild(string mod){string exe=Path.GetFullPath(Path.Combine(mod,"..","..","..","PBZ.exe"));if(!SupportedGameHash(Hash(exe)))throw new Exception("游戏版本不匹配，停止使用固定版本的底座");}
  static bool Allowed(string p){return p=="dlls/main.dll"||(!String.IsNullOrEmpty(p)&&p.StartsWith("Scripts/")&&p.EndsWith(".lua")&&p.Count(c=>c=='/')==1&&!p.Contains("\\"));}
  internal static string Hash(string p){if(!File.Exists(p))return null;using(var s=File.OpenRead(p))using(var h=SHA256.Create())return BitConverter.ToString(h.ComputeHash(s)).Replace("-","");}
  static T Read<T>(string p){return json.Deserialize<T>(File.ReadAllText(p,Encoding.UTF8));}

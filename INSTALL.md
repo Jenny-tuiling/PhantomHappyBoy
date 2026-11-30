@@ -2,7 +2,7 @@
 
 本仓库 ZIP 本身已经包含安装载荷，下载后不用再找别的仓库或补丁。
 
-1. 需要 Windows 和 Steam build **26367565**。请先正常启动过游戏。
+1. 需要 Windows 和 Steam build **26367565 / 26936481**。请先正常启动过游戏。
 2. 备份 `ProjectPBZ/Saved/SaveGames`，退出游戏与设置页。已有旧版先用它原来的 `Uninstall.cmd` 卸载。
 3. 点击 Code → Download ZIP，完整解压，进入含 `Install.cmd`、`payload`、`payload-manifest.json` 的目录。
 4. 双击 `Install.cmd`，选择包含 `platform` 与 `ProjectPBZ` 的游戏根目录。安装器校验游戏与全部载荷，备份旧文件，然后创建桌面快捷方式。
@@ -25,3 +25,5 @@ PowerShell 可读取 `payload-manifest.json` 并用 `Get-FileHash -Algorithm SHA
 ## 测试范围
 
 本版增加单人输入和增强开关修复。完整性、自动逻辑测试与安装夹具测试不等于游戏内实测；具体范围见 [本版验证记录](docs/UPDATE-2026.11.26.md)。新机器请使用自己的备份存档逐项验证。
+
+2026.11.30：支持已登记的新游戏主程序，保留旧版校验；见 [适配与验证范围](docs/UPDATE-2026.11.30.md)。
