@@ -12,6 +12,10 @@
 6. 运行根目录 Install.cmd，选择含 platform、ProjectPBZ 的 PBZ 根目录；确认成功消息和桌面“小朋友快乐玩mod - 多人设备设置”快捷方式。
 7. 接收电脑使用自己的手柄绑定和校准；本包未附带制作机的个人配置。不要把下载 ZIP 说成已经完成安装。
 
+## 屏幕校准当前状态
+
+2026.12.01 的独立页面只有屏幕识别、自动整屏预览、玩家屏幕分配与草稿保存。尚未接入游戏渲染布局；不得宣称支持不同尺寸屏幕的游戏内自动适配。见 docs/UPDATE-2026.12.01.md。
+
 ## 用户要求开发时
 
 src/party-setup 为设置页源码，src/native-local 为本地 native 模块，src/mods 为本地新增或修改的 Lua。先读 docs/SOURCE.md 和 docs/source-map.json。

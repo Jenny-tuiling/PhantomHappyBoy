@@ -32,7 +32,7 @@ partial class FourPlayerSetup {
 
         setupTabs=new TabControl{Dock=DockStyle.Fill,Padding=new Point(22,10)};
         TabPage devices=new TabPage("设备与启动"),tools=new TabPage("游戏工具"),keys=new TabPage("按键说明");
-        foreach(TabPage page in new[]{devices,tools,keys}){
+        foreach(TabPage page in new[]{devices,BuildScreenCalibrationPage(),tools,keys}){
             page.BackColor=BackColor;page.ForeColor=ForeColor;setupTabs.TabPages.Add(page);
         }
         Panel options=new Panel{Dock=DockStyle.Top,Height=134,Width=ClientSize.Width-8};

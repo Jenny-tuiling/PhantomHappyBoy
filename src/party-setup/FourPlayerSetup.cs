@@ -511,6 +511,7 @@ partial class FourPlayerSetup : Form {
         Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);
         bool preview=args.Contains("--preview") || args.Contains("--render-preview");
         using(FourPlayerSetup form=new FourPlayerSetup(preview)){
+            if(args.Contains("--screen-calibration"))form.SelectScreenCalibration();
             int render=Array.IndexOf(args,"--render-preview");
             if(render>=0){
                 if(render+1>=args.Length)throw new ArgumentException("--render-preview needs an output PNG path");

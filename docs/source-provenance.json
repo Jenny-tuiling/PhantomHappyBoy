@@ -1,7 +1,7 @@
 {
   "baseline": "2026.11.25-clean-test",
-  "version": "2026.11.30-game-update",
-  "runtime_changed": true,
+  "version": "2026.12.01-screen-layout-preview",
+  "runtime_changed": false,
   "files": [
     {
       "path": "src/mods/PBZCoop/Scripts/autostart.lua",
@@ -236,24 +236,20 @@
       "sha256": "db70d1db1d00861e425906e2951dec8e6f0152978407ae701268d2a8acd41efc"
     },
     {
-      "path": "src/party-setup/BaseSwitcher.cs",
-      "sha256": "1b7d270c10ffb82717fd6ca8846cc414558ca446fb49e5fe5cd6af3b19784f51"
-    },
-    {
       "path": "src/party-setup/BaseSwitchTests.cs",
       "sha256": "be0fd1ad458abd756ac3136bb00d7d337a04acdb96bf898a25b8356d29bd3038"
     },
     {
-      "path": "src/party-setup/build_setup.py",
-      "sha256": "e2672d494e8012f84c8809f7c79e2486f568b35da9f3322dfa57ff85f301bb9a"
+      "path": "src/party-setup/BaseSwitcher.cs",
+      "sha256": "1b7d270c10ffb82717fd6ca8846cc414558ca446fb49e5fe5cd6af3b19784f51"
     },
     {
       "path": "src/party-setup/CompactUi.cs",
-      "sha256": "513290b7a180084890a364226960cc19f659784b976a7f1eb1f6dc78564bacd0"
+      "sha256": "60139689879344302a3907bab56a78cb547ea634bf84a98fe2ef95b4a1956db8"
     },
     {
       "path": "src/party-setup/FourPlayerSetup.cs",
-      "sha256": "74bc4155dc23d3ec131d8a63c27184ce91528848cb5e924777ec8dbe0f731d65"
+      "sha256": "cfd11286ac67bd240e3544caea6cf5811ef5983a1fe44a41dc996e181477ebfd"
     },
     {
       "path": "src/party-setup/LauncherTests.cs",
@@ -266,6 +262,14 @@
     {
       "path": "src/party-setup/RecoveryUi.cs",
       "sha256": "164d8f59281713ba262d36acec5e9883842ef648af380f63a5cd1eff33d86617"
+    },
+    {
+      "path": "src/party-setup/ScreenCalibration.cs",
+      "sha256": "1af0ed693d1ea345356d4ae584e1faedaae97dce78a339d8a6bc3572b140c4ba"
+    },
+    {
+      "path": "src/party-setup/ScreenCalibrationTests.cs",
+      "sha256": "69357474d01fed8fb75a0299141ec312deeedddeaa378552171fae496f8388c8"
     },
     {
       "path": "src/party-setup/ShortcutContractTests.cs",
@@ -282,6 +286,12 @@
     {
       "path": "src/party-setup/TempPowerUi.cs",
       "sha256": "cc027f266aa0546f4986ee1c57ab188967b2c7e92d67345be38281f92e83a6f2"
+    },
+    {
+      "path": "src/party-setup/build_setup.py",
+      "sha256": "27609a73c1fa1f57c32ea3982f70b999d95d8c7a1167d80b3d6850eaf56a0a61"
     }
-  ]
+  ],
+  "previous_version": "2026.11.30-game-update",
+  "settings_changed": true
 }

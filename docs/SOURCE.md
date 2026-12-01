@@ -1,4 +1,4 @@
-当前增量更新：2026.11.30 游戏 build 26936481 适配，见 [UPDATE-2026.11.30.md](UPDATE-2026.11.30.md)。以下为先前功能基线。
+当前增量更新：2026.12.01 独立屏幕校准预览页，见 [UPDATE-2026.12.01.md](UPDATE-2026.12.01.md)。只更新设置程序，游戏运行时与 11月30日版本一致；以下保留先前功能基线。
 
 # 源码结构与构建范围
 
@@ -39,4 +39,4 @@ cl /nologo /std:c++20 /O2 /MT /EHsc /W3 /utf-8 /LD ..\src\native-local\main_dll.
 
 ## 一致性
 
-安装入口未改；649 项 payload 中受修复影响的程序、脚本和清单已同步更新。tools/verify_package.py 验证完整性；source-provenance.json 记录当前70项源码文件哈希。源码构建后需要另外验证再更新载荷和 manifest；不能直接混入另一个版本 DLL。
+安装入口未改；649 项 payload 中受修复影响的程序、脚本和清单已同步更新。tools/verify_package.py 验证完整性；source-provenance.json 记录当前72项源码文件哈希。源码构建后需要另外验证再更新载荷和 manifest；不能直接混入另一个版本 DLL。

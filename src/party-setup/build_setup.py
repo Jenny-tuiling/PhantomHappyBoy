@@ -10,7 +10,7 @@ parser.add_argument('--output', type=Path, default=root/'四人设备设置.exe'
 parser.add_argument('--test', action='store_true')
 args = parser.parse_args()
 compiler = Path(os.environ.get('WINDIR', r'C:\Windows'))/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
-sources = [root/name for name in ('FourPlayerSetup.cs','AiCompanion.cs','ShortcutHelp.cs','RecoveryUi.cs','TempPowerUi.cs','CompactUi.cs','BaseSwitcher.cs','AssemblyInfo.cs')]
+sources = [root/name for name in ('FourPlayerSetup.cs','AiCompanion.cs','ShortcutHelp.cs','RecoveryUi.cs','TempPowerUi.cs','CompactUi.cs','ScreenCalibration.cs','BaseSwitcher.cs','AssemblyInfo.cs')]
 for source in sources:
     if not source.is_file():
         raise SystemExit('Required maintained source missing: '+str(source))
@@ -23,7 +23,7 @@ common = [str(compiler),'/nologo','/noconfig','/nostdlib+','/platform:x64','/cod
 common += ['/reference:'+str(framework/name) for name in references]
 subprocess.run(common+['/target:winexe','/out:'+str(output)]+[str(p) for p in sources],check=True)
 if args.test:
-    for name in ('LauncherTests','RecoveryTests','AiReadOnlyTests','ShortcutContractTests','TempPowerTests','BaseSwitchTests'):
+    for name in ('LauncherTests','RecoveryTests','AiReadOnlyTests','ShortcutContractTests','TempPowerTests','BaseSwitchTests','ScreenCalibrationTests'):
         test_source=root/(name+'.cs')
         test_output=output.parent/(name+'.exe')
         subprocess.run(common+['/target:exe','/main:'+name,'/out:'+str(test_output)]
